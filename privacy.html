@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anamorphic privacy policy</title>
+<style>
+:root{color-scheme:light dark;--bg:Canvas;--fg:CanvasText;--mute:GrayText;--link:LinkText;--rule:color-mix(in srgb,CanvasText 20%,Canvas)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+header img{width:56px;height:56px;border-radius:12px}
+header .name{font-size:1.3rem;font-weight:600}
+h1{font-size:1.8rem;margin:24px 0 8px}h2{font-size:1.1rem;margin:28px 0 4px}
+p,li{margin:6px 0}.mute{color:var(--mute)}a{color:var(--link)}
+nav{margin:16px 0;padding-top:12px;border-top:1px solid var(--rule)}nav a{margin-right:16px}
+</style>
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt="" width="56" height="56"><span class="name">Anamorphic</span></header>
+<h1>Privacy policy</h1>
+<p class="mute">Last updated 2026-11-27. This policy covers Anamorphic on Mac, iPhone, iPad, Apple TV and Windows.</p>
+
+<h2>No account needed</h2>
+<p>Without signing in, your library, watch history and watchlist stay on your device.</p>
+
+<h2>Your videos are never uploaded</h2>
+<p>Anamorphic plays them straight from where they are: your NAS, media server or device.</p>
+
+<h2>Passwords are stored on your device</h2>
+<p>Share passwords and server sign-ins are kept on your device. Apple devices keep them in the Keychain; on Windows they are kept in an encrypted file that only your Windows account can read. They never sync in Simple mode. If you use Protected sync, end-to-end encrypted copies sync between your devices (you can turn that off); see below.</p>
+
+<h2>Finding posters and details</h2>
+<p>Titles read from your file names are looked up on TMDB through Anamorphic's server, which isn't linked to your account. It uses your IP address only to limit request rates, keeps it briefly in memory and doesn't save it (Supabase, which hosts the server, may keep standard request logs). Posters load directly from TMDB.</p>
+
+<h2>Sync has two modes</h2>
+<p>Sync is optional and only happens if you sign in. Your videos are never uploaded in either mode.</p>
+<p><strong>Simple (the default when you sign in):</strong> your watch history, resume points, play counts, watchlist and match choices sync, encrypted, but the key is held by the sync server, so whoever runs the server can see what you've watched. Libraries and passwords stay on each device.</p>
+<p><strong>Protected (optional, turned on with a recovery key):</strong> synced data is end-to-end encrypted with a key only your devices hold, so the server can't read it. Libraries and, unless you turn it off, share passwords and server sign-ins sync too, as encrypted copies. The server sees your email address, device ids, change times and play counts.</p>
+
+<h2>Your recovery key (Protected sync)</h2>
+<p>Protected sync uses a recovery key that Anamorphic's server never receives and can't recover. If you lose it and every signed-in device, protected data can't be read; you can fall back to Simple sync and keep your watch history. Your library on each device isn't affected. On Apple devices the key is also saved to iCloud Keychain when it's available, which Apple end-to-end encrypts.</p>
+
+<h2>Signing in to Plex</h2>
+<p>If you add a Plex server, you sign in through plex.tv in your browser, so Plex's own privacy policy applies to that sign-in. Jellyfin and Emby talk only to your own server.</p>
+
+<h2>No ads, analytics or tracking</h2>
+<p>Anamorphic doesn't collect anything about how you use it.</p>
+
+<h2>Delete your account any time</h2>
+<p>In the app's Sync settings. The data on your devices stays.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: see the <a href="support.html">support page</a>.</p>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+</main>
+</body>
+</html>
